@@ -24,6 +24,8 @@ public class Evento {
     private int postiTotali;
     
     private int postiPrenotati;
+
+    public String postiDisdetti;
     
     public Evento
     (String titolo, LocalDate data, int postiTotali) {

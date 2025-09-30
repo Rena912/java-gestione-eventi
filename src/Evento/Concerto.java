@@ -9,10 +9,14 @@ public class Concerto extends Evento {
     private LocalTime ora;
     private double prezzo;
 
-    public Concerto(String titolo, LocalDate data, int postiTotali, int ora, double prezzo) {
+    public Concerto(String titolo, LocalDate data, int postiTotali, LocalTime ora, double prezzo) {
         super(titolo, data, postiTotali);
+        this.ora = ora;
+        this.prezzo = prezzo;
+
     
     }
+
 
     public LocalTime getOra() {
         return ora;
@@ -33,4 +37,10 @@ public class Concerto extends Evento {
         this.prezzo = prezzo;
     }
     
+    @Override
+    public String toString(){
+        String prezzoFormattato = String.format(" € %.2f", prezzo);
+        return "\nPrezzo Biglietto: -> " + prezzoFormattato + "\nInizio -> " + ora ;
+
+    }
 }

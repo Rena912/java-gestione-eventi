@@ -5,9 +5,14 @@ import java.time.LocalTime;
 import java.util.InputMismatchException;
 
 public class Concerto extends Evento {
-
+    /*Creare una classe Concerto che estende Evento, che ha anche gli attributi :
+    - ora (LocalTime)
+    - prezzo
+    */
     private LocalTime ora;
     private double prezzo;
+
+    // Aggiungere questi attributi nel costruttore e implementarne getter e setter.
 
     public Concerto(String titolo, LocalDate data, int postiTotali, LocalTime ora, double prezzo) {
         super(titolo, data, postiTotali);
@@ -36,7 +41,9 @@ public class Concerto extends Evento {
     public void setPrezzo(double prezzo) {
         this.prezzo = prezzo;
     }
-    
+    /* Aggiungere i metodi per restituire data e ora formattata e prezzo formattato (##,##€) 
+    Fare l’ override del metodo toString() in modo che venga restituita una stringa del tipo: data e ora formattata - titolo - prezzo formattato
+     */
     @Override
     public String toString(){
         String prezzoFormattato = String.format(" € %.2f", prezzo);

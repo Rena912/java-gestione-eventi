@@ -102,7 +102,7 @@ In caso contrario sollevare eccezione. */
 
     public void prenota(){
         if (data.isBefore(LocalDate.now())){
-            System.err.println("Evento già passato /n impossibile prenotare");
+            throw new InputMismatchException ("Evento già passato /n impossibile prenotare");
         } else if (postiTotali < postiPrenotati){
             System.err.println("Posti Esauriti");
         } else {
@@ -115,7 +115,7 @@ In caso contrario sollevare eccezione. */
 
     public void disdici(){
         if(data.isBefore(LocalDate.now())){
-            System.err.println("Non puoi disdire evento passato");
+            throw new InputMismatchException ("Non puoi disdire evento passato");
         }else if (postiPrenotati == 0 ){
             System.err.println("Non ci prenotazioni per l'evento selezionato");
         }else {
